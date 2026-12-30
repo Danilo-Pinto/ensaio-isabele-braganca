@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dra. Isabele Bragança — Rejuvenescimento 40+ · Juiz de Fora</title>
+<meta name="description" content="Harmonização facial com naturalidade em Juiz de Fora. Rejuvenescimento 40+ com a Dra. Isabele Bragança.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ameixa:#3d1226;--vinho:#6d1f3f;--coral:#e0654a;--rosa:#f3d9d2;--papel:#fdf6f1;--tinta:#2a1620}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Archivo,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55}
+.banner{background:var(--ameixa);color:#fff;text-align:center;padding:.55rem 1rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+/* abertura: trilho 40+ */
+.abertura{display:grid;grid-template-columns:74px 1fr;min-height:92vh}
+.trilho{background:var(--ameixa);color:var(--rosa);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 0}
+.trilho .idade{writing-mode:vertical-rl;font-family:Fraunces,serif;font-size:2rem;letter-spacing:.08em}
+.trilho .cidade{writing-mode:vertical-rl;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;opacity:.8}
+.hero{position:relative;padding:34px clamp(20px,5vw,72px) 56px;overflow:hidden}
+.topo{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--vinho);font-weight:700}
+.hero h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(3rem,8.5vw,7.2rem);line-height:.98;margin:9vh 0 26px;max-width:9ch}
+.hero h1 em{color:var(--coral);font-style:italic}
+.hero .frase{font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.15rem,2.4vw,1.55rem);max-width:34ch;color:var(--vinho)}
+.hero .frase small{display:block;font-family:Archivo;font-style:normal;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;color:var(--tinta);opacity:.75}
+.contornos{position:absolute;right:-130px;top:90px;width:min(560px,80vw);opacity:.5;pointer-events:none}
+.acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px;position:relative}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn-cheio{background:var(--coral);color:#fff}
+.btn-linha{border:1.5px solid var(--ameixa);color:var(--ameixa)}
+.nota{margin-top:44px;display:flex;gap:12px;align-items:center;font-weight:700;color:var(--vinho)}
+.nota .estrelas{color:var(--coral);letter-spacing:2px}
+/* escuta */
+.escuta{background:var(--ameixa);color:var(--papel);padding:84px 0}
+.escuta .grade{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.escuta h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(2.2rem,5vw,4rem);line-height:1.05}
+.escuta h2 em{color:var(--coral)}
+.escuta p{margin-top:22px;max-width:52ch;opacity:.92}
+.passos{list-style:none;display:grid;gap:0}
+.passos li{border-top:1px solid #ffffff33;padding:20px 0;display:grid;grid-template-columns:52px 1fr;gap:14px}
+.passos b{font-family:Fraunces,serif;font-size:1.6rem;color:var(--coral);font-weight:600}
+.passos span{opacity:.9}
+/* preocupações */
+.preocupacoes{padding:84px 0}
+.rotulo{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--coral);font-weight:700}
+.preocupacoes h2,.depoimentos h2,.visita h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;margin:14px 0 34px}
+.abas{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.aba{border:1.5px solid var(--vinho);background:transparent;color:var(--vinho);padding:11px 22px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.aba[aria-selected="true"]{background:var(--vinho);color:#fff}
+.painel{display:none;background:#fff;border:1px solid var(--rosa);border-radius:26px;padding:clamp(26px,4vw,48px)}
+.painel.ativo{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.painel h3{font-family:Fraunces,serif;font-size:2rem;font-weight:600;color:var(--ameixa);margin-bottom:14px}
+.painel ul{list-style:none;display:grid;gap:12px}
+.painel li{border-bottom:1px dashed var(--rosa);padding-bottom:12px}
+.painel li a{text-decoration:none;font-weight:700;color:var(--vinho)}
+.painel li a:hover{color:var(--coral)}
+/* depoimentos */
+.depoimentos{background:var(--rosa);padding:84px 0}
+.trilho-depo{display:grid;grid-auto-flow:column;grid-auto-columns:min(420px,86vw);gap:20px;overflow-x:auto;padding-bottom:18px;scroll-snap-type:x mandatory}
+.cartao{background:var(--papel);border-radius:24px;padding:32px;scroll-snap-align:start;display:flex;flex-direction:column;gap:18px}
+.cartao .estrelas{color:var(--coral);letter-spacing:3px}
+.cartao blockquote{font-family:Fraunces,serif;font-size:1.22rem;line-height:1.45}
+.cartao figcaption{margin-top:auto;font-size:.88rem;opacity:.8}
+/* visita */
+.visita{padding:84px 0 30px}
+.visita .grade{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.dados{display:grid;gap:18px}
+.dados div{border-top:2px solid var(--ameixa);padding-top:14px}
+.dados dt{font-size:.76rem;letter-spacing:.26em;text-transform:uppercase;color:var(--coral);font-weight:700}
+.dados dd{font-size:1.18rem;margin-top:5px}
+.rodape{border-top:1px solid var(--rosa);padding:26px 0 40px;font-size:.85rem;opacity:.8;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flutuante{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:15px 24px;border-radius:999px;box-shadow:0 10px 28px #0003;z-index:5}
+@media(max-width:820px){
+.abertura{grid-template-columns:48px 1fr}
+.trilho .idade{font-size:1.4rem}
+.escuta .grade,.painel.ativo,.visita .grade{grid-template-columns:1fr}
+.hero{padding-top:24px}
+.contornos{right:-220px;top:150px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Ensaio interno · não publicar · não enviar</div>
+
+<header class="abertura">
+  <div class="trilho" aria-hidden="true">
+    <span class="cidade">Juiz de Fora · MG</span>
+    <span class="idade">40+</span>
+    <span class="cidade">Rejuvenescimento</span>
+  </div>
+  <div class="hero">
+    <svg class="contornos" viewBox="0 0 400 520" fill="none" aria-hidden="true">
+      <g stroke="#6d1f3f" stroke-width="1.4">
+        <ellipse cx="200" cy="260" rx="70" ry="105"/><ellipse cx="200" cy="260" rx="105" ry="150"/>
+        <ellipse cx="200" cy="260" rx="140" ry="195"/><ellipse cx="200" cy="260" rx="175" ry="240"/>
+        <path d="M130 215q22-16 44 0M226 215q22-16 44 0" stroke="#e0654a" stroke-width="2.4"/>
+        <path d="M168 340q32 22 64 0" stroke="#e0654a" stroke-width="2.4"/>
+      </g>
+    </svg>
+    <div class="topo"><span>Dra. Isabele Bragança</span><span>Harmonização facial</span></div>
+    <h1>O rosto é <em>um todo.</em></h1>
+    <p class="frase">“O maior erro da harmonização facial é tratar uma parte e esquecer que o rosto é um todo.”
+      <small>Dra. Isabele Bragança · CRBM3 19584</small></p>
+    <div class="acoes">
+      <a class="btn btn-cheio" href="https://wa.me/5532991192561?text=Ol%C3%A1%2C%20Dra.%20Isabele!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20rejuvenescimento.">Agendar avaliação</a>
+      <a class="btn btn-linha" href="#preocupacoes">Ver tratamentos</a>
+    </div>
+    <p class="nota"><span class="estrelas">★★★★★</span> 5,0 no Google · 85 avaliações</p>
+  </div>
+</header>
+
+<section class="escuta">
+  <div class="wrap grade">
+    <div>
+      <p class="rotulo">Antes da seringa, a escuta</p>
+      <h2>Você cuidou de todo mundo. <em>Agora é a sua vez.</em></h2>
+      <p>Na clínica da Dra. Isabele, o plano começa ouvindo a sua história: o que incomoda no espelho, o que você quer manter e o que não quer mudar. Naturalidade não é sorte, é planejamento do rosto inteiro, sem exagero e sem apagar quem você é.</p>
+    </div>
+    <ol class="passos">
+      <li><b>1</b><span><strong>Escuta e avaliação.</strong> Entender o que você busca antes de falar de procedimento.</span></li>
+      <li><b>2</b><span><strong>Plano do rosto todo.</strong> Cada área pensada em conjunto, com explicação clara de cada etapa.</span></li>
+      <li><b>3</b><span><strong>Resultado natural.</strong> Rejuvenescer sem perder a sua identidade, no seu ritmo.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="preocupacoes" id="preocupacoes">
+  <div class="wrap">
+    <p class="rotulo">Por onde começar</p>
+    <h2>O que mais te incomoda hoje?</h2>
+    <div class="abas" role="tablist">
+      <button class="aba" role="tab" aria-selected="true" data-alvo="olhar">Olhar cansado</button>
+      <button class="aba" role="tab" aria-selected="false" data-alvo="contorno">Contorno e flacidez</button>
+      <button class="aba" role="tab" aria-selected="false" data-alvo="pele">Pele e textura</button>
+      <button class="aba" role="tab" aria-selected="false" data-alvo="corpo">Corpo e bem-estar</button>
+    </div>
+
+    <article class="painel ativo" id="olhar">
+      <div><h3>Olhar leve, sem cara de cansaço</h3>
+      <p>Olheiras, linhas ao sorrir e a pálpebra pesada mudam a expressão antes de qualquer outra coisa. O tratamento é planejado para devolver descanso ao olhar, mantendo o seu jeito de sorrir.</p></div>
+      <ul>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20toxina%20botul%C3%ADnica.">Toxina botulínica →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20preenchimento%20facial.">Preenchimento facial →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20olhar.">Avaliação completa →</a></li>
+      </ul>
+    </article>
+
+    <article class="painel" id="contorno">
+      <div><h3>Contorno de volta, sem exagero</h3>
+      <p>Com o tempo, o rosto perde sustentação e o contorno amolece. A harmonização reposiciona volumes e estimula a pele a trabalhar a seu favor, com resultado que as pessoas notam sem saber o que mudou.</p></div>
+      <ul>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20harmoniza%C3%A7%C3%A3o%20facial.">Harmonização facial →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20preenchimento%20facial.">Preenchimento facial →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20uma%20avalia%C3%A7%C3%A3o%20de%20contorno%20facial.">Avaliação completa →</a></li>
+      </ul>
+    </article>
+
+    <article class="painel" id="pele">
+      <div><h3>Pele viva de novo</h3>
+      <p>Textura irregular, manchas e poros aparentes envelhecem tanto quanto a flacidez. Protocolos de pele preparam o terreno para qualquer outro procedimento render mais.</p></div>
+      <ul>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20limpeza%20de%20pele.">Limpeza de pele →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20microagulhamento.">Microagulhamento →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20uma%20avalia%C3%A7%C3%A3o%20da%20minha%20pele.">Avaliação completa →</a></li>
+      </ul>
+    </article>
+
+    <article class="painel" id="corpo">
+      <div><h3>Cuidado que vai além do rosto</h3>
+      <p>Drenagem e depilação completam a rotina de quem quer se sentir bem no próprio corpo, com o mesmo acolhimento do atendimento facial.</p></div>
+      <ul>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20drenagem%20linf%C3%A1tica.">Drenagem linfática →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20saber%20sobre%20depila%C3%A7%C3%A3o.">Depilação →</a></li>
+        <li><a href="https://wa.me/5532991192561?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Avaliação completa →</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="depoimentos">
+  <div class="wrap">
+    <p class="rotulo">Quem já sentou na cadeira</p>
+    <h2>5,0 em 85 avaliações no Google</h2>
+    <div class="trilho-depo">
+      <figure class="cartao"><span class="estrelas">★★★★★</span>
+        <blockquote>“A Dra. Isabele é simplesmente incrível!! Ela tem uma mão leve, é super atenciosa e explica tudo com muito cuidado, o que dá uma segurança enorme durante o procedimento.”</blockquote>
+        <figcaption>Amanda Ribeiro · avaliação no Google · novembro de 2025</figcaption></figure>
+      <figure class="cartao"><span class="estrelas">★★★★★</span>
+        <blockquote>“Minha experiência foi perfeita! Do começo ao fim, da recepção ao procedimento! Quanto cuidado, carinho e competência!”</blockquote>
+        <figcaption>Thaís Fagundes · avaliação no Google · outubro de 2025</figcaption></figure>
+      <figure class="cartao"><span class="estrelas">★★★★★</span>
+        <blockquote>“Desde o primeiro contato com a Carol e com a Isabele, senti muito profissionalismo e cuidado em cada detalhe. O espaço dela é maravilhoso, acolhedor e transmite a sensação de exclusividade.”</blockquote>
+        <figcaption>Angelina Pietrowski · avaliação no Google · agosto de 2025</figcaption></figure>
+      <figure class="cartao"><span class="estrelas">★★★★★</span>
+        <blockquote>“A Dra Isabelle é muito delicada e gentil. Sua secretária também é super atenciosa e faz de tudo pra gente se sentir super a vontade e bem recebida.”</blockquote>
+        <figcaption>Lariane Barbosa · avaliação no Google · janeiro de 2026</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visita">
+  <div class="wrap grade">
+    <div>
+      <p class="rotulo">Visite a clínica</p>
+      <h2>No coração de Juiz de Fora</h2>
+      <a class="btn btn-cheio" href="https://wa.me/5532991192561?text=Ol%C3%A1%2C%20Dra.%20Isabele!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Chamar no WhatsApp</a>
+    </div>
+    <dl class="dados">
+      <div><dt>Endereço</dt><dd>Av. Barão do Rio Branco, 2406 · sala 309<br>Centro · Juiz de Fora/MG · 36016-310</dd></div>
+      <div><dt>Horários</dt><dd>Segunda a sexta · 9h30 às 19h30<br>Sábado · 10h às 13h</dd></div>
+      <div><dt>Contato</dt><dd>(32) 99119-2561<br>@dra.isabelebraganca</dd></div>
+    </dl>
+  </div>
+  <div class="wrap rodape">
+    <span>Clínica Dra. Isabele Bragança · CRBM3 19584</span>
+    <span>Ensaio de página · a versão oficial usará as fotos originais da clínica</span>
+  </div>
+</section>
+
+<div class="banner">Ensaio interno · não publicar · não enviar</div>
+<a class="flutuante" href="https://wa.me/5532991192561?text=Ol%C3%A1%2C%20Dra.%20Isabele!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">WhatsApp</a>
+
+<script>
+document.querySelectorAll('.aba').forEach(function(aba){
+  aba.addEventListener('click',function(){
+    document.querySelectorAll('.aba').forEach(function(a){a.setAttribute('aria-selected','false')});
+    document.querySelectorAll('.painel').forEach(function(p){p.classList.remove('ativo')});
+    aba.setAttribute('aria-selected','true');
+    document.getElementById(aba.dataset.alvo).classList.add('ativo');
+  });
+});
+</script>
+</body>
+</html>
